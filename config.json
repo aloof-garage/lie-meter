@@ -1,0 +1,8 @@
+{
+  "camera_index": 0,
+  "preview_on_launch": false,
+  "use_gpu": true,
+  "whisper_model": "base",
+  "assume_english": false,
+  "calibration_seconds": 15
+}
