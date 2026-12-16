@@ -25,7 +25,7 @@ Run the scoring tests: `.venv\Scripts\python -m tests.test_engine`
 ## Suggested Questions
 1. Do you like feet pics ( ͡° ͜ʖ ͡°)? 
 2. Did you lie about not liking feet pics ( ͠° ͟ʖ ͡°)?
-3. Good Boy, is you password Password.123? Why??
+3. Good Boy/girl, is you password **Password.123**? Why??
 
 ## Models (all pretrained, none trained or fine-tuned)
 | Job | Model |
