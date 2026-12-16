@@ -8,6 +8,8 @@ behaviour has moved away from *your own baseline* measured in the first 15 secon
 **It does not detect lies.** No model here recognises deception, and the index is not a probability
 of lying. Nervousness, caffeine, a noisy room or a bad camera angle all move it.
 
+I just build this for **shits and giggles** So don't take it too seriously, I'm planning to add a actual pulse monitor as an imput so that it could be more accurate.
+
 ## Install (Windows 10/11, Python 3.10-3.12, CPU is enough)
 1. Double-click **install.bat** (needs internet once; downloads about 1.5 GB: PyTorch CPU, wav2vec2, Whisper, MediaPipe models).
 2. Double-click **run.bat**.
@@ -19,6 +21,11 @@ The camera stays off until you press START (set `"preview_on_launch": true` in `
 
 Check your hardware any time: `.venv\Scripts\python -m app.selftest`  
 Run the scoring tests: `.venv\Scripts\python -m tests.test_engine`
+
+## Suggested Questions
+1. Do you like feet pics ( ͡° ͜ʖ ͡°)? 
+2. Did you lie about not liking feet pics ( ͠° ͟ʖ ͡°)?
+3. Good Boy, is you password Password.123? Why??
 
 ## Models (all pretrained, none trained or fine-tuned)
 | Job | Model |
